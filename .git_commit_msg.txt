@@ -1,0 +1,8 @@
+﻿Scaffold Next.js Places aggregator MVP
+
+- Add Next.js app scaffold (pages/, pages/api/places.js, pages/_app.js)
+- Add lib/db.js using better-sqlite3 for SQLite-backed data
+- Add basic global styles and data folder
+- Add package.json and next.config.js; installed dependencies
+
+Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>
